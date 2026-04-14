@@ -1,0 +1,42 @@
+body{
+    background-color: hsl(30, 54%, 90%);
+}
+.Simple{
+    background-color: white;
+    margin: auto;
+    width: 370px;
+    padding: 10px;
+}
+img{
+    width: 100%;
+    border-radius: 10px;
+}
+.Prepare{
+    color: hsl(332, 51%, 32%);
+background-color: lightpink;
+}
+:root {
+  --Stone-100: hsl(30, 54%, 90%);
+  --Stone-150: hsl(30, 18%, 87%);
+  --Stone-600: hsl(30, 10%, 34%);
+  --Stone-900: hsl(24, 5%, 18%);
+  --white: hsl(0, 0%, 100%);
+  --brown-800: hsl(14, 45%, 36%);
+  --rose-800: hsl(332, 51%, 32%);
+}
+.h2{
+    color:  hsl(14, 45%, 36%);;
+}
+.h3{
+    color:  hsl(14, 45%, 36%);
+}
+.h4{
+    color:  hsl(14, 45%, 36%);
+}
+ol li::marker{
+    color: hsl(14, 45%, 36%);
+}
+.prepare{
+    color: black;
+}
+
